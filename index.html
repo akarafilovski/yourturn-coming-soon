@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YourTurn: coming soon</title>
+<meta name="description" content="YourTurn is online booking for salons, clinics and small studios. Launching January 2027.">
+<meta name="theme-color" content="#F6F3EC">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Ccircle cx='18' cy='18' r='15' fill='none' stroke='%230F766E' stroke-width='4'/%3E%3Ccircle cx='18' cy='18' r='5' fill='%2310243A'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+:root { --bg: #F6F3EC; --ink: #10243A; --muted: #3B4F63; --teal: #0F766E; --teal-deep: #0B5A54; --mint: #DDEFEC; --line: #D9D3C5; }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; background: var(--bg); color: var(--ink); font-family: Inter, system-ui, sans-serif; }
+.page { min-height: 100vh; display: flex; flex-direction: column; padding: 32px max(24px, 6vw); }
+.brand { display: flex; align-items: center; gap: 12px; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 24px; letter-spacing: -0.01em; }
+main { flex-grow: 1; display: flex; flex-direction: column; justify-content: center; gap: 24px; max-width: 760px; padding: 48px 0; }
+.tag { align-self: flex-start; background: var(--mint); color: var(--teal-deep); font-weight: 600; font-size: 14px; padding: 8px 16px; border-radius: 999px; }
+h1 { margin: 0; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: clamp(38px, 6vw, 64px); line-height: 1.05; letter-spacing: -0.02em; text-wrap: balance; }
+p { margin: 0; font-size: clamp(16px, 2vw, 20px); line-height: 1.5; color: var(--muted); max-width: 600px; }
+.facts { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; }
+.date { background: var(--ink); color: #fff; font-weight: 600; padding: 16px 24px; border-radius: 12px; }
+.free { color: var(--muted); }
+footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; border-top: 1px solid var(--line); padding-top: 20px; font-size: 14px; color: var(--muted); }
+a { color: var(--teal); }
+a:hover { color: var(--teal-deep); }
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="brand">
+    <svg width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="YourTurn logo"><circle cx="18" cy="18" r="15" fill="none" stroke="#0F766E" stroke-width="4"/><circle cx="18" cy="18" r="5" fill="#10243A"/></svg>
+    YourTurn
+  </header>
+  <main>
+    <span class="tag">Coming soon</span>
+    <h1>Online booking your customers will actually use.</h1>
+    <p>YourTurn helps salons, clinics and small studios fill their calendar: customers pick a free time in a few taps, you see the whole day at a glance.</p>
+    <div class="facts">
+      <div class="date">Launching January 2027</div>
+      <span class="free">Free for everyone until 30 June 2027</span>
+    </div>
+  </main>
+  <footer>
+    <span>© 2026 YourTurn</span>
+  </footer>
+</div>
+</body>
+</html>
