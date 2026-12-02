@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="104 100 820 820" role="img" aria-label="YourTurn">
+<title>YourTurn</title>
+<style>:root{--lm-lit-o:#8E9BFF; --lm-lit-i:#8E9BFF; --lm-shade:#6D7BE0; --lm-p0:#5BD3A4; --lm-pl:#74DDB5; --lm-pt:#49C497; --lm-pb0:#2FA77A; --lm-pb1:#4FD9A6; --lm-pr0:#47C497; --lm-pr1:#3DB68A; --lm-check:#0A1120; --lm-dot:#5BD3A4;}</style>
+<defs>
+<linearGradient id="fgo" gradientUnits="userSpaceOnUse" x1="0" y1="197.7" x2="0" y2="542.7"><stop offset="0" stop-color="var(--lm-lit-o)"/><stop offset="1" stop-color="var(--lm-shade)"/></linearGradient>
+<linearGradient id="fgi" gradientUnits="userSpaceOnUse" x1="0" y1="542.7" x2="0" y2="847.7"><stop offset="0" stop-color="var(--lm-shade)"/><stop offset="1" stop-color="var(--lm-lit-i)"/></linearGradient>
+<linearGradient id="fgb" gradientUnits="userSpaceOnUse" x1="695" y1="0" x2="872" y2="0"><stop offset="0" stop-color="var(--lm-pb0)"/><stop offset="1" stop-color="var(--lm-pb1)"/></linearGradient>
+<linearGradient id="fgr" gradientUnits="userSpaceOnUse" x1="0" y1="400" x2="0" y2="523"><stop offset="0" stop-color="var(--lm-pr0)"/><stop offset="1" stop-color="var(--lm-pr1)"/></linearGradient>
+<clipPath id="fcp"><path d="M687.2 221.1 A366 366 0 0 1 878.1 523 L698.6 523 A187 187 0 0 0 601.8 378.4 Z"/></clipPath>
+<clipPath id="fca"><path d="M380 380 L566 422 L653.8 429.5 L618.8 515 L618.8 700 L380 700 Z"/></clipPath>
+</defs>
+<g>
+<path d="M795.1 559 A283 283 0 1 1 497 260.1 L497 218.6 A324.5 324.5 0 1 0 836.7 559 Z" fill="url(#fgi)"/>
+<path d="M836.7 559 A324.5 324.5 0 1 1 497 218.6 L497 177 A366 366 0 1 0 878.2 559 Z" fill="url(#fgo)"/>
+<path d="M497 108 L656 217 L497 322 Z" fill="var(--lm-shade)"/>
+<path d="M497 108 L656 217 L497 218.2 Z" fill="var(--lm-lit-o)"/>
+</g>
+<g clip-path="url(#fcp)">
+<rect x="590" y="200" width="300" height="340" fill="var(--lm-p0)"/>
+<path d="M601.8 378.4 L705 315 L733 357 L722 470 L650 470 Z" fill="var(--lm-pl)"/>
+<path d="M687.2 221.1 L722 262 L705 315 Z" fill="var(--lm-pt)"/>
+<path d="M785 453 L850 400 L890 400 L890 530 Z" fill="url(#fgr)"/>
+<path d="M695 523 L785 453 L872 523 Z" fill="url(#fgb)"/>
+</g>
+<path d="M691.7 376 L723.3 406.7 L786.7 341.7 L802.7 358.3 L723.3 443.3 L675 392.7 Z" fill="var(--lm-check)"/>
+<circle cx="368.1" cy="390.7" r="30" fill="var(--lm-dot)"/>
+<circle cx="306.6" cy="542.1" r="30" fill="var(--lm-dot)"/>
+<circle cx="368.2" cy="693.6" r="30" fill="var(--lm-dot)"/>
+<circle cx="517.5" cy="755.8" r="30" fill="var(--lm-dot)"/>
+<circle cx="657.6" cy="693.3" r="30" fill="var(--lm-dot)"/>
+<g>
+<path d="M447.5 478L447.5 545.5A70.5 70.5 0 0 0 588.5 545.5L588.5 520C588.5 490.6 596.1 471.4 647.4 454.8L632.6 409.2C559.9 432.6 540.5 481.4 540.5 520L540.5 545.5A22.5 22.5 0 0 1 495.5 545.5L495.5 478Z" fill="var(--lm-shade)" clip-path="url(#fca)"/>
+<path d="M566 422 L653.8 429.5 L618.8 515 Z" fill="var(--lm-shade)"/>
+<g clip-path="url(#fca)"><path d="M471.5 478L471.5 545.5A46.5 46.5 0 0 0 564.5 545.5L564.5 520C564.5 486 578 452 640 432L632.6 409.2C559.9 432.6 540.5 481.4 540.5 520L540.5 545.5A22.5 22.5 0 0 1 495.5 545.5L495.5 478Z" fill="var(--lm-lit-i)"/>
+<path d="M566 422 L653.8 429.5 C625 440 600 460 590 490 L578 445 Z" fill="var(--lm-lit-i)"/></g>
+</g>
+  
+</svg>
